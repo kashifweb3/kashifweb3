@@ -1,52 +1,27 @@
-Hi, I'm Mohammad Kashif
+### Security Engineer & Systems Architect | Rust & Applied Math
 
-Economics | Mathematics | Operations Research & Optimization | Python | SQL
+Building **CircuitGuard (ZeroDrift AI)** — an open-source, API-first runtime security middleware and transaction signing firewall engineered in **Rust** to stop high-velocity financial drains, AI agent tool abuse, and internal lateral movement.
 
-I am an Economics graduate pursuing an M.A. in Economics, with a strong interest in Operations Research, Optimization, Mathematics, Econometrics, Data Analysis, and Supply Chain.
+---
 
-Interests
-Operations Research & Optimization
-Mathematical Economics
-Econometrics
-Mathematics
-Supply Chain & Logistics
-Quantitative Analysis
-Financial Markets & Investing
-Business & Decision Analytics
-Currently Learning
-Calculus
-Linear Algebra
-Probability & Statistics
-Operations Research
-Optimization
-Econometrics
-Python
-SQL
-Data Analysis
-Technical Stack
+#### Core Architecture & Focus Areas
+- **Low-Latency Decision Engine (Rust):** Fail-closed state machines, idempotency enforcement, and microsecond-level request evaluation.
+- **Statistical Circuit-Breakers:** Multi-window velocity tracking (`1m` to `7d`), Z-score anomaly scoring, and real-time accounting invariants.
+- **AI Runtime Guardrails:** Cosine similarity, vector intent filtering, and Shannon entropy detection to block prompt injections and unauthorized agent actions.
+- **Graph-Based Blast-Radius Control:** Live privilege graphs and shortest-path pruning (`BFS` / `Dijkstra`) to isolate compromised identities before they reach signing infrastructure.
+- **Transaction Simulation & Tamper-Evident Telemetry:** Pre-execution dry-run verification, cryptographic policy enforcement, and SHA-256 chained audit logs.
 
-Languages: Python, SQL
+---
 
-Data: NumPy, Pandas
+#### Tech Stack & Ecosystem
+- **Systems & Backend:** `Rust`, `Tokio`, `Axum`, `Linux (Ubuntu)`, `Docker`, `Redis`, `PostgreSQL`
+- **Math, AI & Graph Engines:** `ndarray`, `statrs`, `petgraph`, `ONNX Runtime (ort)`
+- **Cryptography & Web3 Security:** `ring`, `ed25519-dalek`, `sha2`, `alloy`, `revm`
 
-Scientific Computing: SciPy
+---
 
-Databases: PostgreSQL
-
-Optimization: PuLP, Pyomo, OR-Tools
-
-Projects
-
-I am building practical projects around:
-
-Mathematical optimization
-Supply chain optimization
-Inventory optimization
-Transportation and routing
-Economic data analysis
-Econometric modelling
-Financial analysis
-Portfolio optimization
-Long-Term Goal
-
-To work on challenging real-world problems using mathematics, optimization, economics, and data, pursue research in Operations Research/Optimization, and eventually build my own technology-driven business.
+#### Current Engineering Roadmap
+- [x] **Architecture:** 8-Layer Autonomous Runtime Security & Transaction Firewall Blueprint
+- [ ] **Phase 1:** Core Rust Systems Foundation & Statistical Anomaly Engine (`TxGuard-CLI` & `CircuitBreaker-v1`)
+- [ ] **Phase 2:** AI Agent Vector & Entropy Guardrail Proxy (`VectorWall-Proxy`)
+- [ ] **Phase 3:** Graph Lateral Movement Isolator & Pre-Execution Transaction Simulator (`CircuitGuard Core MVP`)
